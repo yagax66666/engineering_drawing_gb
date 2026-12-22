@@ -1,5 +1,7 @@
 # engineering-drawing-gb
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 面向中国工程制图国家标准（GB/T）的 AI 解题与矢量出图技能。它把**画法几何解析建模**、**GB/T 规范审查**与**零第三方依赖的纯 Python 3 绘图引擎**结合在一起，支持在拿到文字题或题目照片后自动计算精确几何投影、生成符合国标的 **SVG / ASCII DXF R12 / 高清 PNG** 标准答案，并在交付前完成 PNG 视觉自检。
 
 ## 核心能力
